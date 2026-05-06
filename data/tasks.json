@@ -1,0 +1,68 @@
+{
+    "tasks": [
+        {
+            "task_id": "T001",
+            "student_id": "S001",
+            "title": "Math Assignment 1",
+            "status": "completed",
+            "due_date": "2024-01-15",
+            "score": 90
+        },
+        {
+            "task_id": "T002",
+            "student_id": "S002",
+            "title": "Science Lab Report",
+            "status": "pending",
+            "due_date": "2024-01-20",
+            "score": null
+        },
+        {
+            "task_id": "T003",
+            "student_id": "S003",
+            "title": "English Essay",
+            "status": "completed",
+            "due_date": "2024-01-18",
+            "score": 95
+        },
+        {
+            "task_id": "T004",
+            "student_id": "S004",
+            "title": "Math Assignment 1",
+            "status": "overdue",
+            "due_date": "2024-01-15",
+            "score": null
+        },
+        {
+            "task_id": "T005",
+            "student_id": "S005",
+            "title": "Science Lab Report",
+            "status": "completed",
+            "due_date": "2024-01-20",
+            "score": 82
+        },
+        {
+            "task_id": "T006",
+            "student_id": "S006",
+            "title": "English Essay",
+            "status": "overdue",
+            "due_date": "2024-01-18",
+            "score": null
+        },
+        {
+            "task_id": "T007",
+            "student_id": "S007",
+            "title": "Math Assignment 2",
+            "status": "completed",
+            "due_date": "2024-01-25",
+            "score": 98
+        },
+        {
+            "task_id": "T008",
+            "student_id": "S008",
+            "title": "Science Lab Report",
+            "status": "pending",
+            "due_date": "2024-01-20",
+            "score": null
+        }
+    ]
+}

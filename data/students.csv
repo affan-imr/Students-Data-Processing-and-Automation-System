@@ -1,0 +1,11 @@
+student_id,name,age,grade,attendance,math,science,english
+S001,Alice Johnson,20,A,92,88,91,85
+S002,Bob Smith,21,B,78,72,68,80
+S003,Carol White,19,A,95,95,97,93
+S004,David Brown,22,C,60,55,62,58
+S005,Eva Martinez,20,B,85,80,78,88
+S006,Frank Lee,21,D,45,40,50,42
+S007,Grace Kim,19,A,98,99,96,97
+S008,Henry Wilson,23,C,65,60,58,70
+S009,Isla Thomas,20,B,82,75,80,85
+S010,Jack Davis,21,F,30,35,28,40
